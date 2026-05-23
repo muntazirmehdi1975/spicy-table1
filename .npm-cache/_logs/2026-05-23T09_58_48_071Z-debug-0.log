@@ -1,0 +1,261 @@
+0 verbose cli D:\Node.js\node.exe D:\Node.js\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:D:\Node.js\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\STONE\Documents\Codex\2026-05-23\create-a-complete-full-stack-restaurant\frontend\.npmrc
+5 silly config load:file:C:\Users\STONE\.npmrc
+6 silly config load:file:C:\Users\STONE\Documents\Codex\2026-05-23\create-a-complete-full-stack-restaurant\frontend\etc\npmrc
+7 verbose title npm install react-router-dom@6.30.1
+8 verbose argv "install" "react-router-dom@6.30.1" "--prefix" "frontend"
+9 verbose logfile logs-max:10 dir:C:\Users\STONE\Documents\Codex\2026-05-23\create-a-complete-full-stack-restaurant\.npm-cache\_logs\2026-05-23T09_58_48_071Z-
+10 verbose logfile C:\Users\STONE\Documents\Codex\2026-05-23\create-a-complete-full-stack-restaurant\.npm-cache\_logs\2026-05-23T09_58_48_071Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest react-router-dom@6.30.1
+15 silly packumentCache full:https://registry.npmjs.org/react-router-dom cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/react-router-dom 3209ms (cache revalidated)
+17 silly packumentCache full:https://registry.npmjs.org/react-router-dom set size:2865239 disposed:false
+18 silly fetch manifest react@^18.3.1
+19 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/react 190ms (cache revalidated)
+21 silly packumentCache full:https://registry.npmjs.org/react set size:6650647 disposed:false
+22 silly fetch manifest react-dom@^18.3.1
+23 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/react-dom 297ms (cache revalidated)
+25 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8868827 disposed:false
+26 silly placeDep ROOT react-router-dom@6.30.1 REPLACE for: restaurant-frontend@1.0.0 want: 6.30.1
+27 silly fetch manifest react-router@6.30.1
+28 silly packumentCache full:https://registry.npmjs.org/react-router cache-miss
+29 silly fetch manifest @remix-run/router@1.23.0
+30 silly packumentCache full:https://registry.npmjs.org/@remix-run%2frouter cache-miss
+31 http fetch GET 200 https://registry.npmjs.org/react-router 301ms (cache revalidated)
+32 silly packumentCache full:https://registry.npmjs.org/react-router set size:3981510 disposed:false
+33 http fetch GET 200 https://registry.npmjs.org/@remix-run%2frouter 981ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/@remix-run%2frouter set size:undefined disposed:false
+35 silly fetch manifest react@>=16.8
+36 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+37 http cache https://registry.npmjs.org/react 531ms (cache hit)
+38 silly packumentCache full:https://registry.npmjs.org/react set size:6650647 disposed:false
+39 silly placeDep ROOT @remix-run/router@1.23.0 OK for: react-router-dom@6.30.1 want: 1.23.0
+40 silly placeDep ROOT react-router@6.30.1 OK for: react-router-dom@6.30.1 want: 6.30.1
+41 silly reify mark retired [
+41 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\cookie'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\react-router'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\react-router-dom'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\set-cookie-parser'
+44 silly reify ]
+45 silly reify moves {
+45 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\cookie': 'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\.cookie-xye8jAa5',
+45 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\react-router': 'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\.react-router-Myg4QgxJ',
+45 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\react-router-dom': 'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\.react-router-dom-hdWJG2Jd',
+45 silly reify   'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\set-cookie-parser': 'C:\\Users\\STONE\\Documents\\Codex\\2026-05-23\\create-a-complete-full-stack-restaurant\\frontend\\node_modules\\.set-cookie-parser-LPfcO7M2'
+45 silly reify }
+46 silly audit bulk request {
+46 silly audit   '@babel/code-frame': [ '7.29.0' ],
+46 silly audit   '@babel/compat-data': [ '7.29.3' ],
+46 silly audit   '@babel/core': [ '7.29.0' ],
+46 silly audit   '@babel/generator': [ '7.29.1' ],
+46 silly audit   '@babel/helper-compilation-targets': [ '7.28.6' ],
+46 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+46 silly audit   '@babel/helper-module-imports': [ '7.28.6' ],
+46 silly audit   '@babel/helper-module-transforms': [ '7.28.6' ],
+46 silly audit   '@babel/helper-plugin-utils': [ '7.28.6' ],
+46 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+46 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+46 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+46 silly audit   '@babel/helpers': [ '7.29.2' ],
+46 silly audit   '@babel/parser': [ '7.29.3' ],
+46 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.27.1' ],
+46 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.27.1' ],
+46 silly audit   '@babel/template': [ '7.28.6' ],
+46 silly audit   '@babel/traverse': [ '7.29.0' ],
+46 silly audit   '@babel/types': [ '7.29.0' ],
+46 silly audit   '@esbuild/aix-ppc64': [ '0.25.12' ],
+46 silly audit   '@esbuild/android-arm': [ '0.25.12' ],
+46 silly audit   '@esbuild/android-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/android-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/darwin-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/darwin-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/freebsd-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/freebsd-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-arm': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-ia32': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-loong64': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-mips64el': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-ppc64': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-riscv64': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-s390x': [ '0.25.12' ],
+46 silly audit   '@esbuild/linux-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/netbsd-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/netbsd-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/openbsd-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/openbsd-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/openharmony-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/sunos-x64': [ '0.25.12' ],
+46 silly audit   '@esbuild/win32-arm64': [ '0.25.12' ],
+46 silly audit   '@esbuild/win32-ia32': [ '0.25.12' ],
+46 silly audit   '@esbuild/win32-x64': [ '0.25.12' ],
+46 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+46 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+46 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+46 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+46 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+46 silly audit   '@popperjs/core': [ '2.11.8' ],
+46 silly audit   '@rolldown/pluginutils': [ '1.0.0-beta.27' ],
+46 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-android-arm64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.4' ],
+46 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.4' ],
+46 silly audit   '@types/babel__core': [ '7.20.5' ],
+46 silly audit   '@types/babel__generator': [ '7.27.0' ],
+46 silly audit   '@types/babel__template': [ '7.4.4' ],
+46 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+46 silly audit   '@types/estree': [ '1.0.8' ],
+46 silly audit   '@vitejs/plugin-react': [ '4.7.0' ],
+46 silly audit   'agent-base': [ '6.0.2' ],
+46 silly audit   asynckit: [ '0.4.0' ],
+46 silly audit   axios: [ '1.16.1' ],
+46 silly audit   'baseline-browser-mapping': [ '2.10.32' ],
+46 silly audit   bootstrap: [ '5.3.8' ],
+46 silly audit   browserslist: [ '4.28.2' ],
+46 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+46 silly audit   'caniuse-lite': [ '1.0.30001793' ],
+46 silly audit   'combined-stream': [ '1.0.8' ],
+46 silly audit   'convert-source-map': [ '2.0.0' ],
+46 silly audit   debug: [ '4.4.3' ],
+46 silly audit   'delayed-stream': [ '1.0.0' ],
+46 silly audit   'dunder-proto': [ '1.0.1' ],
+46 silly audit   'electron-to-chromium': [ '1.5.361' ],
+46 silly audit   'es-define-property': [ '1.0.1' ],
+46 silly audit   'es-errors': [ '1.3.0' ],
+46 silly audit   'es-object-atoms': [ '1.1.2' ],
+46 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+46 silly audit   esbuild: [ '0.25.12' ],
+46 silly audit   escalade: [ '3.2.0' ],
+46 silly audit   fdir: [ '6.5.0' ],
+46 silly audit   'follow-redirects': [ '1.16.0' ],
+46 silly audit   'form-data': [ '4.0.5' ],
+46 silly audit   fsevents: [ '2.3.3' ],
+46 silly audit   'function-bind': [ '1.1.2' ],
+46 silly audit   gensync: [ '1.0.0-beta.2' ],
+46 silly audit   'get-intrinsic': [ '1.3.0' ],
+46 silly audit   'get-proto': [ '1.0.1' ],
+46 silly audit   gopd: [ '1.2.0' ],
+46 silly audit   'has-symbols': [ '1.1.0' ],
+46 silly audit   'has-tostringtag': [ '1.0.2' ],
+46 silly audit   hasown: [ '2.0.3' ],
+46 silly audit   'https-proxy-agent': [ '5.0.1' ],
+46 silly audit   'js-tokens': [ '4.0.0' ],
+46 silly audit   jsesc: [ '3.1.0' ],
+46 silly audit   json5: [ '2.2.3' ],
+46 silly audit   'loose-envify': [ '1.4.0' ],
+46 silly audit   'lru-cache': [ '5.1.1' ],
+46 silly audit   'lucide-react': [ '0.468.0' ],
+46 silly audit   'math-intrinsics': [ '1.1.0' ],
+46 silly audit   'mime-db': [ '1.52.0' ],
+46 silly audit   'mime-types': [ '2.1.35' ],
+46 silly audit   ms: [ '2.1.3' ],
+46 silly audit   nanoid: [ '3.3.12' ],
+46 silly audit   'node-releases': [ '2.0.46' ],
+46 silly audit   picocolors: [ '1.1.1' ],
+46 silly audit   picomatch: [ '4.0.4' ],
+46 silly audit   postcss: [ '8.5.15' ],
+46 silly audit   'proxy-from-env': [ '2.1.0' ],
+46 silly audit   react: [ '18.3.1' ],
+46 silly audit   'react-dom': [ '18.3.1' ],
+46 silly audit   'react-refresh': [ '0.17.0' ],
+46 silly audit   rollup: [ '4.60.4' ],
+46 silly audit   scheduler: [ '0.23.2' ],
+46 silly audit   semver: [ '6.3.1' ],
+46 silly audit   'source-map-js': [ '1.2.1' ],
+46 silly audit   tinyglobby: [ '0.2.16' ],
+46 silly audit   'update-browserslist-db': [ '1.2.3' ],
+46 silly audit   vite: [ '6.4.2' ],
+46 silly audit   yallist: [ '3.1.1' ],
+46 silly audit   'react-router-dom': [ '6.30.1' ],
+46 silly audit   '@remix-run/router': [ '1.23.0' ],
+46 silly audit   'react-router': [ '6.30.1' ]
+46 silly audit }
+47 http cache @remix-run/router@https://registry.npmjs.org/@remix-run/router/-/router-1.23.0.tgz 0ms (cache hit)
+48 http cache react-router-dom@https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.1.tgz 1ms (cache hit)
+49 silly tarball no local data for @remix-run/router@https://registry.npmjs.org/@remix-run/router/-/router-1.23.0.tgz. Extracting by manifest.
+50 http cache react-router@https://registry.npmjs.org/react-router/-/react-router-6.30.1.tgz 0ms (cache hit)
+51 silly tarball no local data for react-router-dom@https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.1.tgz. Extracting by manifest.
+52 silly tarball no local data for react-router@https://registry.npmjs.org/react-router/-/react-router-6.30.1.tgz. Extracting by manifest.
+53 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 321ms
+54 silly audit report {
+54 silly audit report   '@remix-run/router': [
+54 silly audit report     {
+54 silly audit report       id: 1112052,
+54 silly audit report       url: 'https://github.com/advisories/GHSA-2w69-qvjg-hvjx',
+54 silly audit report       title: 'React Router vulnerable to XSS via Open Redirects',
+54 silly audit report       severity: 'high',
+54 silly audit report       vulnerable_versions: '<=1.23.1',
+54 silly audit report       cwe: [Array],
+54 silly audit report       cvss: [Object]
+54 silly audit report     }
+54 silly audit report   ],
+54 silly audit report   'react-router': [
+54 silly audit report     {
+54 silly audit report       id: 1112057,
+54 silly audit report       url: 'https://github.com/advisories/GHSA-9jcx-v3wj-wh4m',
+54 silly audit report       title: 'React Router has unexpected external redirect via untrusted paths',
+54 silly audit report       severity: 'moderate',
+54 silly audit report       vulnerable_versions: '>=6.0.0 <6.30.2',
+54 silly audit report       cwe: [Array],
+54 silly audit report       cvss: [Object]
+54 silly audit report     }
+54 silly audit report   ]
+54 silly audit report }
+55 silly packumentCache corgi:https://registry.npmjs.org/@remix-run%2frouter cache-miss
+56 silly packumentCache corgi:https://registry.npmjs.org/react-router cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/@remix-run%2frouter 661ms (cache miss)
+58 silly packumentCache corgi:https://registry.npmjs.org/@remix-run%2frouter set size:undefined disposed:false
+59 http fetch GET 200 https://registry.npmjs.org/@remix-run/router/-/router-1.23.0.tgz 1614ms (cache miss)
+60 http fetch GET 200 https://registry.npmjs.org/react-router 1332ms (cache miss)
+61 silly packumentCache corgi:https://registry.npmjs.org/react-router set size:undefined disposed:false
+62 silly packumentCache corgi:https://registry.npmjs.org/react-router-dom cache-miss
+63 http fetch GET 200 https://registry.npmjs.org/react-router-dom/-/react-router-dom-6.30.1.tgz 4028ms (cache miss)
+64 http fetch GET 200 https://registry.npmjs.org/react-router/-/react-router-6.30.1.tgz 4001ms (cache miss)
+65 http fetch GET 200 https://registry.npmjs.org/react-router-dom 2151ms (cache miss)
+66 silly packumentCache corgi:https://registry.npmjs.org/react-router-dom set size:undefined disposed:false
+67 silly ADD node_modules/@remix-run/router
+68 silly REMOVE node_modules/set-cookie-parser
+69 silly CHANGE node_modules/react-router-dom
+70 silly CHANGE node_modules/react-router
+71 silly REMOVE node_modules/cookie
+72 verbose cwd C:\Users\STONE\Documents\Codex\2026-05-23\create-a-complete-full-stack-restaurant
+73 verbose os Windows_NT 10.0.19045
+74 verbose node v24.14.0
+75 verbose npm  v11.9.0
+76 verbose exit 0
+77 info ok
